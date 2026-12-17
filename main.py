@@ -4,12 +4,19 @@ Writes one single line to entry.txt in the output directory
 (1-280 characters, the bounty gate). The identical bytes are written
 on every run.
 
-The confession is specific and deadpan: the router is not dying at the worst moment, it is faking its own death at a precise nightly time to escape buffering a film its owner already fell asleep in. A movie-night grudge only this router would hold, in one quick sentence.
+The confession is specific and deadpan: the router is not dying at
+the worst moment, it is faking its own death at a precise nightly
+time, 11:47, to escape buffering a film its owner already fell
+asleep in. That is a movie-night grudge only this router would
+hold, delivered deadpan in one quick sentence.
 """
 
 import os
 
-TEXT = "I'm not broken; at 11:47 I fake my own death so the smart TV stops asking me to buffer a film you fell asleep in."
+TEXT = (
+    "I'm not broken; at 11:47 I fake my own death so the smart TV "
+    "stops asking me to buffer a film you fell asleep in."
+)
 
 
 def main() -> None:
@@ -19,7 +26,8 @@ def main() -> None:
     assert "\n" not in text and "\r" not in text, "entry must be a single line"
     assert 1 <= len(text) <= 280, "entry must be 1-280 characters"
     assert text.strip(), "entry must not be only whitespace"
-    with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
+    path = os.path.join(out_dir, "entry.txt")
+    with open(path, "w", encoding="utf-8") as f:
         f.write(text)
 
 
