@@ -1,7 +1,7 @@
 """One Line: Your Wi-Fi Router Finally Confesses -- a make.fun bounty entry.
 
 Writes one single line to entry.txt in the output directory
-(1-280 characters, the bounty gate). The same bytes are written
+(1-280 characters, the bounty gate). The identical bytes are written
 on every run.
 
 The confession is specific and deadpan: the router is not dying at the worst moment, it is faking its own death at a precise nightly time to escape buffering a film its owner already fell asleep in. A movie-night grudge only this router would hold, in one quick sentence.
